@@ -13,6 +13,24 @@ public abstract class EmployeeDecorator : Employee
     {
         Employee = employee;
     }
+
+    public override string Name
+    {
+        get => Employee.Name;
+        set => Employee.Name = value;
+    }
+
+    public override double BaseSalary
+    {
+        get => Employee.BaseSalary;
+        set => Employee.BaseSalary = value;
+    }
+
+    public override IBankService BankService
+    {
+        get => Employee.BankService;
+        set => Employee.BankService = value;
+    }
     public override string GetInfo()
     {
         return Employee.GetInfo();
